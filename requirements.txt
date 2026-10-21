@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+celery
+redis
+sqlmodel
+psycopg2-binary
+pydantic
+pydantic-settings
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+requests
