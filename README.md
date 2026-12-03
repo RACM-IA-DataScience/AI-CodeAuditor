@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — AI-CodeAuditor: DevSecOps & Auditoría con IA" width="100%" />
+</p>
+
 # 🛡️ AI-CodeAuditor
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
